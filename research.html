@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Jae-Hong Pyo</title>
+<meta name="description" content="Research of Jae-Hong Pyo: projection methods for the Navier-Stokes equations, Gauge-Uzawa methods, and dual singular function methods for corner singularities.">
+<meta name="author" content="Jae-Hong Pyo">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html">Jae-Hong Pyo</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="cv.html">CV</a><a href="people.html">People</a><a href="links.html">Links</a></nav>
+  </div>
+</header>
+<div class="band"><div class="wrap">
+<h1>Research</h1><p class="lede">Finite element methods for incompressible flows, with an emphasis on rigorous stability and error analysis supported by numerical experiments.</p>
+</div></div>
+<main id="main" class="wrap">
+
+
+<section class="theme">
+  <h2>Projection methods for the Navier-Stokes equations</h2>
+  <p>In the incompressible Navier-Stokes equations the velocity and the pressure are coupled through the
+  divergence-free constraint. Projection-type methods split each time step into simpler elliptic problems,
+  which makes large computations affordable but raises delicate questions about boundary conditions,
+  stability and accuracy.</p>
+  <p>The gauge method replaces the pressure by a gauge variable, and the Gauge-Uzawa method combines the
+  gauge formulation with an Uzawa-type pressure update. This research establishes error estimates for the
+  semi-discrete gauge method, introduces the Gauge-Uzawa finite element method and proves its unconditional
+  stability, and analyzes second-order variants such as the stabilized Gauge-Uzawa method and BDF2 schemes.</p>
+  <ul class="refs">
+    <li><a href="publications.html#gum-1">The Gauge-Uzawa Finite Element Method, Part I: The Navier-Stokes Equations</a> <span class="muted">SIAM Journal on Numerical Analysis, 2005</span></li><li><a href="publications.html#gauge-semi">Error Estimates for Semi-Discrete Gauge Methods for the Navier-Stokes Equations</a> <span class="muted">Mathematics of Computation, 2005</span></li><li><a href="publications.html#normal-mode">Normal Mode Analysis of Second-Order Projection Methods for Incompressible Flows</a> <span class="muted">Discrete and Continuous Dynamical Systems, Series B, 2005</span></li><li><a href="publications.html#sgum-semi">Error Estimates for the Second Order Semi-Discrete Stabilized Gauge-Uzawa Method for the Navier-Stokes Equations</a> <span class="muted">International Journal of Numerical Analysis and Modeling, 2013</span></li><li><a href="publications.html#sgum-full">Error Estimates for the Fully Discrete Stabilized Gauge-Uzawa Method, Part I: The Navier-Stokes Equations</a> <span class="muted">Korean Journal of Mathematics, 2013</span></li><li><a href="publications.html#classification">A Classification of the Second Order Projection Methods to Solve the Navier-Stokes Equations</a> <span class="muted">Korean Journal of Mathematics, 2014</span></li>
+  </ul>
+</section>
+
+<section class="theme">
+  <h2>Coupled flow models</h2>
+  <p>The same framework extends to flows coupled with other physics: thermally driven flow under the
+  Boussinesq approximation, flows with variable density, and nanofluid models. Each coupling adds
+  nonlinear terms whose treatment determines whether the discrete scheme remains stable.</p>
+  <ul class="refs">
+    <li><a href="publications.html#gum-2">The Gauge-Uzawa Finite Element Method, Part II: The Boussinesq Equations</a> <span class="muted">Mathematical Models and Methods in Applied Sciences, 2006</span></li><li><a href="publications.html#gum-density">Gauge-Uzawa Methods for Incompressible Flows with Variable Density</a> <span class="muted">Journal of Computational Physics, 2007</span></li><li><a href="publications.html#sgum-boussinesq">Fully Discrete Finite Element Approximation for the Stabilized Gauge-Uzawa Method to Solve the Boussinesq Equations</a> <span class="muted">Journal of Applied Mathematics, 2013</span></li><li><a href="publications.html#sgum-density">The Second-Order Stabilized Gauge-Uzawa Method for Incompressible Flows with Variable Density</a> <span class="muted">Korean Journal of Mathematics, 2019</span></li><li><a href="publications.html#nanofluid">The Stability of Gauge-Uzawa Method to Solve Nanofluid</a> <span class="muted">J. KSIAM, 2020</span></li>
+  </ul>
+</section>
+
+<section class="theme">
+    <h2>Corner singularities and the dual singular function method</h2>
+    <p>On a polygonal domain with a re-entrant corner, solutions of elliptic problems are no longer smooth:
+    they contain singular functions whose form is known but whose coefficients, the stress intensity
+    factors, are not. Standard finite element methods then converge at a reduced rate.</p>
+    <p>The dual singular function method uses the singular functions and their duals to compute the
+    stress intensity factors and to recover the optimal convergence rate on quasi-uniform meshes. This
+    research extends the method from the Poisson problem to interface problems, the Helmholtz and heat
+    equations, and the Stokes equations, including formulations based on the Uzawa iteration.</p>
+    <ul class="refs">
+      <li><a href="publications.html#dsfm-stokes">A Finite Element Dual Singular Function Method to Solve the Stokes Equations Including Corner Singularities</a> <span class="muted">International Journal of Numerical Analysis and Modeling, 2015</span></li><li><a href="publications.html#dsfm-heat">Finite Element Dual Singular Function Method for Helmholtz and Heat Equations</a> <span class="muted">J. KSIAM, 2018</span></li><li><a href="publications.html#dsfm-algorithms">Algorithms to Apply Finite Element Dual Singular Function Method for the Stokes Equations Including Corner Singularities</a> <span class="muted">J. KSIAM, 2019</span></li><li><a href="publications.html#uzawa-dsfm">An Optimal Finite Element Method with Uzawa Iteration for Stokes Equations Including Corner Singularities</a> <span class="muted">Journal of Mathematics, 2021</span></li><li><a href="publications.html#sfm-interface">A Finite Element Method Using Singular Functions: Interface Problems</a> <span class="muted">Hokkaido Mathematical Journal, 2007</span></li>
+    </ul>
+</section>
+
+<section class="theme">
+  <h2>Iterative solvers for saddle-point problems</h2>
+  <p>The Uzawa iteration is a classical solver for the Stokes system. Its convergence depends on a
+  relaxation parameter, and this research identifies the optimal choice of that parameter.</p>
+  <ul class="refs"><li><a href="publications.html#uzawa-relax">Optimal Relaxation Parameter for the Uzawa Method</a> <span class="muted">Numerische Mathematik, 2004</span></li></ul>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>Jae-Hong Pyo · Department of Mathematics, Kangwon National University</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+</body>
+</html>
